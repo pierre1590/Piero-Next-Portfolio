@@ -23,7 +23,7 @@ const Footer: React.FC = () => {
           <a href="https://www.iubenda.com/privacy-policy/60158333" className="iubenda-white iubenda-noiframe iubenda-embed iubenda-noiframe " title="Privacy Policy ">
             Privacy Policy
           </a>
-          <a href="https://www.iubenda.com/privacy/60158333/cookie-policy" className="iubenda-white iubenda-noiframe iubenda-embed iubenda-noiframe" title="Cookie Policy">
+          <a href="https://www.iubenda.com/privacy-policy/60158333/cookie-policy" className="iubenda-white iubenda-noiframe iubenda-embed iubenda-noiframe" title="Cookie Policy">
             Cookie Policy
           </a>
         </div>
