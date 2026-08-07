@@ -16,7 +16,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.540.0",
-    "next": "^15.5.23",
+    "next": "^16.3.0",
     "react": "^19.1.2",
     "react-dom": "^19.1.2",
     "react-icons": "^5.5.0",
@@ -41,5 +41,9 @@
   "engines": {
     "npm": "12.0.2",
     "node": "^24.15.0"
+  },
+  "allowScripts": {
+    "@tailwindcss/oxide@4.1.12": true,
+    "unrs-resolver@1.11.1": true
   }
 }
