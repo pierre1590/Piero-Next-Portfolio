@@ -31,6 +31,7 @@ const Footer: React.FC = () => {
         {/* Copyright notice */}
         <p className="text-sm text-gray-500">
           Piero Sabino © {new Date().getFullYear()}
+          prova
         </p>
       </div>
     </footer>

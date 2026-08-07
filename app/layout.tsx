@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import PierobotProvider from '@/components/pierobot/PierobotProvider';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -45,20 +46,21 @@ export const metadata: Metadata = {
     title: 'Piero Sabino - Portfolio',
     description: 'Portfolio personale di Piero Sabino, sviluppatore Full-stack. Scopri i miei progetti e le mie competenze.',
     creator: '@tuo-username-twitter',
-    images: ['./public/Piero.jpg'],
+    images: ['/Piero.jpg'],
   },
 
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="it">
+    <html lang="it" suppressHydrationWarning>
       <body className="bg-white text-gray-900">
         <div className="flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-grow">
             {children}
           </main>
+          {/* <PierobotProvider /> */}
           <Footer />
         </div>
       </body>

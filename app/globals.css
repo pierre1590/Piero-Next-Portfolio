@@ -127,3 +127,53 @@
     @apply bg-background text-foreground;
   }
 }
+
+
+@keyframes pierobotFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pierobotSoftFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes pierobotBubbleIn {
+  0% {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.pierobot-avatar {
+  animation:
+    pierobotFadeUp 420ms ease-out,
+    pierobotSoftFloat 4.8s 420ms ease-in-out infinite;
+  will-change: transform;
+}
+
+.pierobot-bubble {
+  animation: pierobotBubbleIn 420ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pierobot-avatar,
+  .pierobot-bubble {
+    animation: none;
+  }
+}
